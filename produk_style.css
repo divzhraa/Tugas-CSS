@@ -1,0 +1,46 @@
+/* Pengaturan umum halaman */
+body {
+    margin: 0; /* Menghilangkan margin default */
+    font-family: sans-serif; /* Font tanpa serif */
+    background-color: #f4f4f4; /* Warna background abu-abu terang */
+    background-image: url('https://png.pngtree.com/thumb_back/fh260/background/20221201/pngtree-black-shiny-wallpaper-background-design-image_1484065.jpg'); /* Gambar latar */
+    background-repeat: repeat; /* Pengulangan gambar */
+    background-size: auto; /* Ukuran otomatis */
+}
+
+/* Pengaturan judul utama */
+h1 {
+    text-align: center; /* Teks rata tengah */
+    color: #8854d0; /* Warna teks gelap */
+    margin-bottom: 40px; /* Jarak bawah 40px */
+}
+
+/* Pengaturan kartu produk */
+.product-card {
+    background-color: white; /* Background putih */
+    border: 1px solid #ddd; /* Border abu-abu tipis */
+    border-radius: 8px; /* Sudut membulat */
+    padding: 20px; /* Ruang dalam 20px */
+    margin: 20px auto; /* Jarak luar 20px, auto untuk center */
+    width: 300px; /* Lebar tetap 300px */
+    text-align: center; /* Teks rata tengah */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Bayangan halus */
+}
+
+/* Pengaturan gambar produk */
+.product-card img {
+    width: 100%; /* Lebar penuh dalam kartu */
+    height: 300px; /* Tinggi tetap 200px */
+    object-fit: cover; /* Gambar tidak terdistorsi */
+    margin-bottom: 15px; /* Jarak bawah 15px */
+}
+
+/* Pengaturan tombol */
+.product-card button {
+    background-color: #007bff; /* Background biru */
+    color: white; /* Teks putih */
+    padding: 10px 20px; /* Ruang dalam 10px vertikal, 20px horizontal */
+    border: none; /* Tanpa border */
+    border-radius: 5px; /* Sudut membulat */
+    cursor: pointer; /* Kursor berubah jadi pointer */
+}

@@ -1,0 +1,20 @@
+/* Styling untuk h1 */
+h1 {
+    color: rgb(255, 0, 174);
+    text-align: center;
+}
+
+/* Styling untuk paragraf */
+p {
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+}
+
+/* Styling untuk tombol */
+button {
+    background-color: rgb(27, 149, 183);
+    color: white;
+    padding: 10px;
+    border: none; /* agar tidak ada border default */
+    cursor: pointer; /* ubah cursor jadi tangan saat hover */
+}

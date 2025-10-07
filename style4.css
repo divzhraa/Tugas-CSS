@@ -1,0 +1,98 @@
+body { 
+PEMROGRAMAN WEB (2025) 19 
+ 
+    font-family: sans-serif; 
+    margin: 20px; 
+    padding-bottom: 200px; /* Untuk melihat fixed element */ 
+} 
+ 
+/* Display Properties */ 
+.display-box { 
+    background-color: lightblue; 
+    border: 1px solid blue; 
+    padding: 10px; 
+    margin: 5px; 
+    width: 150px; /* Hanya berlaku untuk block dan inline-block */ 
+    display: block; /* Default untuk div */ 
+} 
+ 
+.display-inline { 
+    background-color: lightgreen; 
+    border: 1px solid green; 
+    padding: 10px; 
+    margin: 5px; 
+    /* width dan height tidak berlaku di sini */ 
+    display: inline; /* Default untuk span */ 
+} 
+ 
+.display-inline-block { 
+    background-color: lightcoral; 
+    border: 1px solid red; 
+    padding: 10px; 
+    margin: 5px; 
+    width: 150px; /* Sekarang berlaku! */ 
+    height: 50px; /* Sekarang berlaku! */ 
+    display: inline-block; 
+} 
+ 
+/* Positioning */ 
+.container-relative { 
+    position: relative; /* Ini penting agar absolute-child relatif terhadapnya */ 
+    width: 400px; 
+    height: 200px; 
+    border: 2px solid purple; 
+    margin-top: 50px; 
+    padding: 20px; 
+    background-color: #f9f9f9; 
+} 
+ 
+.absolute-child { 
+    position: absolute; 
+    top: 20px; 
+    right: 20px; 
+    background-color: orange; 
+    padding: 10px; 
+    border: 1px solid darkorange; 
+    color: white; 
+} 
+ 
+.fixed-element { 
+    position: fixed; 
+    bottom: 20px; 
+    right: 20px; 
+    background-color: #28a745; 
+    color: white; 
+
+ 
+    padding: 15px 25px; 
+    border-radius: 5px; 
+    z-index: 1000; /* Pastikan di atas elemen lain */ 
+} 
+ 
+/* Flexbox */ 
+.flex-container { 
+    display: flex; /* Aktifkan flexbox */ 
+    border: 2px solid #3498db; 
+    padding: 10px; 
+    background-color: #ecf0f1; 
+    justify-content: space-around; /* Menyebarkan item secara merata */ 
+    align-items: center; /* Menengahkan item secara vertikal */ 
+} 
+ 
+.flex-container-center { 
+    display: flex; 
+    border: 2px solid #e74c3c; 
+    padding: 10px; 
+    background-color: #fbecec; 
+    justify-content: center; /* Menengahkan item secara horizontal */ 
+    align-items: center; /* Menengahkan item secara vertikal */ 
+    height: 100px; /* Tinggi untuk demonstrasi */ 
+} 
+ 
+.flex-item { 
+    background-color: #9b59b6; 
+    color: white; 
+    padding: 20px; 
+    margin: 5px; 
+    border-radius: 5px; 
+} 
