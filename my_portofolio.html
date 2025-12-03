@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <!-- Meta tag untuk karakter encoding dan viewport -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Judul halaman -->
+    <title>Portfolio Saya</title>
+    <!-- Link ke file CSS eksternal -->
+    <link rel="stylesheet" href="my_portofolio.css">
+</head>
+<body>
+    <!-- Header dengan navigasi -->
+    <div id="header">
+        <!-- Nama di header -->
+        <h1>Nama Saya</h1>
+        <!-- Navigasi utama -->
+        <nav>
+            <!-- Link navigasi dengan anchor ke setiap section -->
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+
+    <!-- Section Home/Hero Area -->
+    <section id="home" class="hero-area">
+        <h2>Haii!! Aku Diva</h2>
+        <p>Saya adalah Diva Arifatus Azzahra, siswi aktif di SMK Negeri 1 Nganjuk yang saat ini mengambil jurusan Pengembangan Game. Bidang ini saya pilih karena saya memiliki minat besar dalam dunia teknologi dan pengembangan permainan digital.</p>
+    </section>
+
+    <!-- Section About -->
+    <section id="about" class="content-section">
+        <h2>Tentang Saya</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Saya adalah seorang pengembang web dengan pengalaman lebih dari 5 tahun dalam industri teknologi. Saya memiliki keahlian dalam berbagai bahasa pemrograman dan framework modern.</p>
+                <p>Saya percaya bahwa teknologi harus dapat diakses oleh semua orang, dan saya selalu berusaha untuk membuat solusi yang intuitif dan ramah pengguna.</p>
+                <p>Di luar pekerjaan, saya menikmati hiking, fotografi, dan membaca buku tentang teknologi terbaru dan novel romance.</p>
+            </div>
+            <div class="about-image">
+                <img src="image/diva.jpg" alt="Foto Profil">
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projects -->
+    <section id="projects" class="content-section">
+        <h2>Proyek Saya</h2>
+        <div class="projects-grid">
+            <!-- Proyek 1 -->
+            <div class="project-item">
+                <h3>Website Produk</h3>
+                <img src="image/contoh web.png" alt="Proyek Web Produk">
+                <p>Platform jual beli produk lengkap dengan sistem pembayaran dan jenis barang.</p>
+            </div>
+            <!-- Proyek 2 -->
+            <div class="project-item">
+                <h3>Desain 3D</h3>
+                <img src="image/3d.png" alt="Proyek Desain 3D">
+                <p>3D kami menghadirkan detail yang nyata dan kualitas visual tinggi yang membuat setiap desain tampak hidup. Dengan teknologi canggih dan presisi sempurna, kami menjamin hasil 3D yang memukau dan siap meningkatkan nilai serta daya tarik produk Anda.</p>
+            </div>
+            <!-- Proyek 3 -->
+            <div class="project-item">
+                <h3>Desain Logo</h3>
+                <img src="image/desain logo.png" alt="Proyek Desain Logo">
+                <p>Desain logo ini menghadirkan tampilan yang simpel namun kuat, dengan bentuk dan warna yang tegas untuk memperkuat identitas brand. Gaya minimalisnya membuat logo mudah diingat, serbaguna, dan cocok digunakan di berbagai media promosi.</p>
+            </div>
+            <!-- Proyek 4 -->
+            <div class="project-item">
+                <h3>Game Develope</h3>
+                <img src="image/game.png" alt="Proyek Game Platformer">
+                <p>Kami juga mendesain game yang menonjolkan kreativitas dan inovasi dalam setiap detailnya, menghadirkan pengalaman bermain yang imersif dan menarik. Dengan perpaduan grafis berkualitas, alur cerita yang kuat, serta gameplay interaktif, kami menciptakan dunia game yang seru, memikat, dan tak terlupakan bagi para pemain.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="content-section">
+        <h2>Hubungi Saya</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Informasi Kontak</h3>
+                <p><strong>Email:</strong> divariffatus@email.com</p>
+                <p><strong>Telepon:</strong> +62 812 3456 7890</p>
+                <p><strong>Lokasi:</strong> Nganjuk, Indonesia</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">LinkedIn</a>
+                    <a href="#" class="social-link">GitHub</a>
+                    <a href="#" class="social-link">Twitter</a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h3>Kirim Pesan</h3>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Nama</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="main-footer">
+        <p>&copy; 2023 Diva Arifatus Azzahra. Hak Cipta Dilindungi.</p>
+    </footer>
+</body>
+</html>
